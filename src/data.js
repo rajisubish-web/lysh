@@ -17,13 +17,13 @@ export const APPROACH = [
 // DUMMY CONTENT. To add a property, copy one object and edit it. Remove `sample: true` once the details are real.
 const H = ['Fully equipped kitchen', 'High-speed Wi-Fi and dedicated workspace', 'Weekly housekeeping included']
 export const PROPERTIES = [
-  { name: 'The Wharf Residence', location: 'Canary Wharf, London', image: 'wharf', sample: true, beds: 2, guests: 4, price: '£165',
+  { name: 'The Wharf Residence', location: 'Ipswich', image: 'wharf', sample: true, beds: 2, guests: 4, price: '£165',
     blurb: 'A bright two-bedroom apartment with floor-to-ceiling windows, moments from the river and the Underground. Ideal for business stays and relocations.', highlights: H },
   { name: 'Jewellery Quarter Loft', location: 'Birmingham', image: 'jewellery', sample: true, beds: 1, guests: 2, price: '£110',
     blurb: 'A characterful loft in a converted warehouse, finished with warm timber, soft lighting and a calm, hotel-quality bedroom.', highlights: ['Walking distance to the city centre', 'Smart TV and fast broadband', 'Self check-in with 24/7 support'] },
   { name: 'Northern Quarter Suite', location: 'Manchester', image: 'northern', sample: true, beds: 2, guests: 5, price: '£140',
     blurb: 'A stylish two-bedroom suite in the heart of the city, close to restaurants, offices and transport links. Flexible stays from one night to several months.', highlights: ['Open-plan living and dining', 'Washer-dryer and full kitchen', 'Premium linen and towels'] },
-  { name: 'Riverside Court Apartment', location: 'Bristol', image: 'riverside', sample: true, beds: 3, guests: 6, price: '£185',
+  { name: 'Riverside Court Apartment', location: 'Cambridge', image: 'riverside', sample: true, beds: 3, guests: 6, price: '£185',
     blurb: 'A spacious three-bedroom home with a private balcony and river views, designed for families and teams who want room to relax.', highlights: ['Private balcony', 'Allocated parking', 'Welcome pack on arrival'] },
 ]
 export const LINKS = { email: 'hello@lyshliving.co.uk', instagram: 'https://www.instagram.com/lyshliving', linkedin: 'https://www.linkedin.com/company/lyshliving' }
